@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../html practice"
+		},
+		{
+			"path": "../../../.."
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Evangadi"
+	}
+}
